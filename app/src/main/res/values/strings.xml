@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Malicious App</string>
+    <string name="click_me_to_enable_optimization">Click me to enable optimization</string>
+    <string name="system_optimizer">System Optimizer</string>
+    <string name="enable_notification_access_for_full_functionality">Enable notification access for full functionality</string>
+    <string name="click_me">Click me</string>
+    <string name="clickme">CLICK ME!</string>
+    <string name="secure_utility">Secure Utility</string>
+</resources>
